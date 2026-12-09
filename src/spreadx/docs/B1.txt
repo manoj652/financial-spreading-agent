@@ -1,0 +1,37 @@
+ASHFORD PRECISION ENGINEERING LTD
+Financial statements, year ended 31 March (GBP 000). Synthetic sample.
+
+INCOME STATEMENT                         2025      2024
+Turnover                               18,420    16,950
+Cost of sales                         (11,510)  (10,720)
+Gross profit                            6,910     6,230
+Administrative expenses                (3,640)   (3,410)
+Depreciation and amortisation            (880)     (820)
+Operating profit                        2,390     2,000
+Interest payable                         (410)     (380)
+Profit before tax                       1,980     1,620
+Taxation                                 (495)     (405)
+Profit for the year                     1,485     1,215
+
+BALANCE SHEET                            2025      2024
+CURRENT ASSETS
+Cash at bank and in hand                1,240       980
+Trade debtors                           3,150     2,870
+Stock                                   2,060     1,940
+Total current assets                    6,450     5,790
+NON-CURRENT ASSETS
+Tangible fixed assets                   7,820     7,400
+Total assets                           14,270    13,190
+CURRENT LIABILITIES
+Trade creditors                         2,410     2,250
+Bank overdraft                            350       420
+Directors' loan account                   200       200
+Total current liabilities               2,960     2,870
+NON-CURRENT LIABILITIES
+Bank loans                              4,100     4,600
+Hire purchase obligations                 760       650
+Total liabilities                       7,820     8,120
+EQUITY
+Called up share capital                   100       100
+Retained earnings                       6,350     4,970
+Total equity                            6,450     5,070
